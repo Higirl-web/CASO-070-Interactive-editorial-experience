@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<package version="3.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="bookid" prefix="rendition: http://www.idpf.org/vocab/rendition/# ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+		<meta name="generator" content="Adobe InDesign 22.0" />
+		<meta name="cover" content="x1.png" />
+		<meta property="ibooks:specified-fonts">true</meta>
+		<dc:title>CASO 070</dc:title>
+		<dc:creator>Valee Rosero - We bloom</dc:creator>
+		<dc:subject>Investigación criminal, misterio, thriller, narrativa interactiva, evidencias, caso policial</dc:subject>
+		<dc:description>Revista interactiva de investigación criminal en la que el lector deberá revisar evidencias, descubrir contradicciones y reconstruir un caso que parecía estar resuelto.</dc:description>
+		<dc:publisher>Proyecto académico | Taller - Diseño Editorial Interactivo</dc:publisher>
+		<dc:date>25-11-2026</dc:date>
+		<dc:rights>© 2026 Valentina Rosero. Proyecto académico. Todos los derechos reservados.</dc:rights>
+		<dc:language>es-ES</dc:language>
+		<meta property="dcterms:modified">2026-11-27T04:49:36Z</meta>
+		<dc:identifier id="bookid">urn:uuid:bc5d540e-4f1a-4d66-8b78-93fb74f15c7d</dc:identifier>
+		<!--fixed-layout options-->
+		<meta property="rendition:layout">pre-paginated</meta>
+		<meta property="rendition:orientation">landscape</meta>
+		<meta property="rendition:spread">none</meta>
+		<!--accessibility options-->
+	</metadata>
+	<manifest>
+		<item id="CASO_070-1" href="CASO_070-1.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-2" href="CASO_070-2.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-3" href="CASO_070-3.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-4" href="CASO_070-4.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-5" href="CASO_070-5.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-6" href="CASO_070-6.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-7" href="CASO_070-7.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-8" href="CASO_070-8.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-9" href="CASO_070-9.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-10" href="CASO_070-10.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-11" href="CASO_070-11.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-12" href="CASO_070-12.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-13" href="CASO_070-13.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-14" href="CASO_070-14.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-15" href="CASO_070-15.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-16" href="CASO_070-16.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-17" href="CASO_070-17.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-18" href="CASO_070-18.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="CASO_070-19" href="CASO_070-19.xhtml" media-type="application/xhtml+xml" properties="scripted" />
+		<item id="toc" href="toc.xhtml" media-type="application/xhtml+xml" properties="nav" />
+		<item id="idGeneratedStyles.css" href="css/idGeneratedStyles.css" media-type="text/css" />
+		<item id="LumiosTypewriter-Old.otf" href="font/LumiosTypewriter-Old.otf" media-type="application/vnd.ms-opentype" />
+		<item id="LumiosTypewriter-Tape.otf" href="font/LumiosTypewriter-Tape.otf" media-type="application/vnd.ms-opentype" />
+		<item id="x1.png" href="image/1.png" media-type="image/png" properties="cover-image" />
+		<item id="x102.png" href="image/102.png" media-type="image/png" />
+		<item id="x115.png" href="image/115.png" media-type="image/png" />
+		<item id="x117.png" href="image/117.png" media-type="image/png" />
+		<item id="x127.png" href="image/127.png" media-type="image/png" />
+		<item id="x131.png" href="image/131.png" media-type="image/png" />
+		<item id="x132.png" href="image/132.png" media-type="image/png" />
+		<item id="x2.png" href="image/2.png" media-type="image/png" />
+		<item id="x22.png" href="image/22.png" media-type="image/png" />
+		<item id="x4.png" href="image/4.png" media-type="image/png" />
+		<item id="x42.png" href="image/42.png" media-type="image/png" />
+		<item id="x49.png" href="image/49.png" media-type="image/png" />
+		<item id="x5.png" href="image/5.png" media-type="image/png" />
+		<item id="x52.png" href="image/52.png" media-type="image/png" />
+		<item id="x67.png" href="image/67.png" media-type="image/png" />
+		<item id="x69.png" href="image/69.png" media-type="image/png" />
+		<item id="x73.png" href="image/73.png" media-type="image/png" />
+		<item id="Caso_Resuelto__Daniel_Reyes.png" href="image/Caso_Resuelto__Daniel_Reyes.png" media-type="image/png" />
+		<item id="CERRADO_Stamped_Aged_Paper_Files.png" href="image/CERRADO_Stamped_Aged_Paper_Files.png" media-type="image/png" />
+		<item id="Distressed_Antique_Parchment_Sheet.png" href="image/Distressed_Antique_Parchment_Sheet.png" media-type="image/png" />
+		<item id="elementos_caso_070.png" href="image/elementos_caso_070.png" media-type="image/png" />
+		<item id="elementos_caso_0701.png" href="image/elementos_caso_0701.png" media-type="image/png" />
+		<item id="elementos_caso_07010.png" href="image/elementos_caso_07010.png" media-type="image/png" />
+		<item id="elementos_caso_07011.png" href="image/elementos_caso_07011.png" media-type="image/png" />
+		<item id="elementos_caso_07012.png" href="image/elementos_caso_07012.png" media-type="image/png" />
+		<item id="elementos_caso_07013.png" href="image/elementos_caso_07013.png" media-type="image/png" />
+		<item id="elementos_caso_0702.png" href="image/elementos_caso_0702.png" media-type="image/png" />
+		<item id="elementos_caso_0703.png" href="image/elementos_caso_0703.png" media-type="image/png" />
+		<item id="elementos_caso_0704.png" href="image/elementos_caso_0704.png" media-type="image/png" />
+		<item id="elementos_caso_0705.png" href="image/elementos_caso_0705.png" media-type="image/png" />
+		<item id="elementos_caso_0706.png" href="image/elementos_caso_0706.png" media-type="image/png" />
+		<item id="elementos_caso_0707.png" href="image/elementos_caso_0707.png" media-type="image/png" />
+		<item id="elementos_caso_0708.png" href="image/elementos_caso_0708.png" media-type="image/png" />
+		<item id="elementos_caso_0709.png" href="image/elementos_caso_0709.png" media-type="image/png" />
+		<item id="Evidence_Bag_with_Personal_Belongings.png" href="image/Evidence_Bag_with_Personal_Belongings.png" media-type="image/png" />
+		<item id="Evidence_Bag_with_Personal_Belongings1.png" href="image/Evidence_Bag_with_Personal_Belongings1.png" media-type="image/png" />
+		<item id="Evidence_Bag_with_Personal_Belongings2.png" href="image/Evidence_Bag_with_Personal_Belongings2.png" media-type="image/png" />
+		<item id="Evidence_Bag_with_Personal_Belongings3.png" href="image/Evidence_Bag_with_Personal_Belongings3.png" media-type="image/png" />
+		<item id="Evidence_Bag_with_USB_Drive-1-.png" href="image/Evidence_Bag_with_USB_Drive%281%29.png" media-type="image/png" />
+		<item id="Evidence_Bag__Cold_Case_File.png" href="image/Evidence_Bag__Cold_Case_File.png" media-type="image/png" />
+		<item id="Evidencia_09_CD_Jewel_Case.png" href="image/Evidencia_09_CD_Jewel_Case.png" media-type="image/png" />
+		<item id="Grainy_Midnight_Gas_Station_Surveillance.png" href="image/Grainy_Midnight_Gas_Station_Surveillance.png" media-type="image/png" />
+		<item id="Grainy_Midnight_Gas_Station_Surveillance1.png" href="image/Grainy_Midnight_Gas_Station_Surveillance1.png" media-type="image/png" />
+		<item id="Grainy_Nighttime_Gas_Station_Surveillance.png" href="image/Grainy_Nighttime_Gas_Station_Surveillance.png" media-type="image/png" />
+		<item id="Midnight_Minimarket_CCTV_Walkthrough.png" href="image/Midnight_Minimarket_CCTV_Walkthrough.png" media-type="image/png" />
+		<item id="Midnight_Minimarket_CCTV_Walkthrough1.png" href="image/Midnight_Minimarket_CCTV_Walkthrough1.png" media-type="image/png" />
+		<item id="Night_Surveillance__Woman_Entering_Dark_SUV.png" href="image/Night_Surveillance__Woman_Entering_Dark_SUV.png" media-type="image/png" />
+		<item id="Night_Surveillance__Woman_Entering_Dark_SUV1.png" href="image/Night_Surveillance__Woman_Entering_Dark_SUV1.png" media-type="image/png" />
+		<item id="Night_Surveillance__Woman_Entering_Dark_SUV2.png" href="image/Night_Surveillance__Woman_Entering_Dark_SUV2.png" media-type="image/png" />
+		<item id="Night_Vision_Renault_SUV_Surveillance.png" href="image/Night_Vision_Renault_SUV_Surveillance.png" media-type="image/png" />
+		<item id="post_it_1.png" href="image/post_it_1.png" media-type="image/png" />
+		<item id="post_it_2.png" href="image/post_it_2.png" media-type="image/png" />
+		<item id="post_it_4.png" href="image/post_it_4.png" media-type="image/png" />
+		<item id="Ride_Service_Investigation_Receipts.png" href="image/Ride_Service_Investigation_Receipts.png" media-type="image/png" />
+		<item id="Torn_Aged_Parchment_Sheet.png" href="image/Torn_Aged_Parchment_Sheet.png" media-type="image/png" />
+		<item id="Torn_Aged_Parchment_Sheet1.png" href="image/Torn_Aged_Parchment_Sheet1.png" media-type="image/png" />
+		<item id="Torn_Aged_Parchment_Sheet2.png" href="image/Torn_Aged_Parchment_Sheet2.png" media-type="image/png" />
+		<item id="Vintage_Aged_Paper_Envelope_Front.png" href="image/Vintage_Aged_Paper_Envelope_Front.png" media-type="image/png" />
+		<item id="Vintage_Colombian_Police_Evidence_Report.png" href="image/Vintage_Colombian_Police_Evidence_Report.png" media-type="image/png" />
+		<item id="Vintage_Dossier_Folder_with_Aged_Papers.png" href="image/Vintage_Dossier_Folder_with_Aged_Papers.png" media-type="image/png" />
+		<item id="Vintage_Evidence_CD_Collage.png" href="image/Vintage_Evidence_CD_Collage.png" media-type="image/png" />
+		<item id="Vintage_Evidence_CD_Collage1.png" href="image/Vintage_Evidence_CD_Collage1.png" media-type="image/png" />
+		<item id="Vintage_Kraft_Paper_Envelope_Open.png" href="image/Vintage_Kraft_Paper_Envelope_Open.png" media-type="image/png" />
+		<item id="Vintage_Vehicle_Registration_Report.png" href="image/Vintage_Vehicle_Registration_Report.png" media-type="image/png" />
+		<item id="Vintage_Vehicle_Registration_Report1.png" href="image/Vintage_Vehicle_Registration_Report1.png" media-type="image/png" />
+		<item id="Warm_Lantern_on_Weathered_Wood.png" href="image/Warm_Lantern_on_Weathered_Wood.png" media-type="image/png" />
+		<item id="Warm_Lantern_on_Weathered_Wood1.png" href="image/Warm_Lantern_on_Weathered_Wood1.png" media-type="image/png" />
+		<item id="WhatsApp_Chat_with_Emma_Labeled.png" href="image/WhatsApp_Chat_with_Emma_Labeled.png" media-type="image/png" />
+		<item id="WhatsApp_Chat_with_Emma_Labeled1.png" href="image/WhatsApp_Chat_with_Emma_Labeled1.png" media-type="image/png" />
+		<item id="dragzoom-1-.js" href="script/dragzoom%281%29.js" media-type="text/javascript" />
+		<item id="Efecto_de_sonido.js" href="script/Efecto_de_sonido.js" media-type="text/javascript" />
+		<item id="idGeneratedScript.js" href="script/idGeneratedScript.js" media-type="text/javascript" />
+		<item id="interacciones.js" href="script/interacciones.js" media-type="text/javascript" />
+		<item id="Musica_4.js" href="script/Musica_4.js" media-type="text/javascript" />
+		<item id="typewriter_sin_gsap.js" href="script/typewriter_sin_gsap.js" media-type="text/javascript" />
+		<item id="zoom.js" href="script/zoom.js" media-type="text/javascript" />
+		<item id="caso070-bg-music" href="audio/Amy Winehouse - Back To Black (Instrumental).mp3" media-type="audio/mpeg" />
+	<item id="caso070-typewriter-sound" href="audio/maquina-de-escribir.mp3" media-type="audio/mpeg" />
+	</manifest>
+	<spine>
+		<itemref idref="CASO_070-1" />
+		<itemref idref="CASO_070-2" />
+		<itemref idref="CASO_070-3" />
+		<itemref idref="CASO_070-4" />
+		<itemref idref="CASO_070-5" />
+		<itemref idref="CASO_070-6" />
+		<itemref idref="CASO_070-7" />
+		<itemref idref="CASO_070-8" />
+		<itemref idref="CASO_070-9" />
+		<itemref idref="CASO_070-10" />
+		<itemref idref="CASO_070-11" />
+		<itemref idref="CASO_070-12" />
+		<itemref idref="CASO_070-13" />
+		<itemref idref="CASO_070-14" />
+		<itemref idref="CASO_070-15" />
+		<itemref idref="CASO_070-16" />
+		<itemref idref="CASO_070-17" />
+		<itemref idref="CASO_070-18" />
+		<itemref idref="CASO_070-19" />
+	</spine>
+</package>

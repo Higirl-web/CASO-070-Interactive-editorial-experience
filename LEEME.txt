@@ -1,0 +1,8 @@
+CASO 070 — versión web
+
+1. Sube TODO el contenido de esta carpeta a un hosting estático (Netlify, Cloudflare Pages, GitHub Pages u otro).
+2. La URL principal debe apuntar a index.html.
+3. Abre la URL y haz clic dentro del expediente para habilitar audio según las políticas del navegador.
+4. Usa la URL pública/iframe del hosting para insertarlo en Behance si el proveedor y Behance permiten el embed.
+
+Nota: el paquete conserva las páginas XHTML, imágenes, audio y scripts del EPUB. Las fuentes incrustadas del EPUB no se redistribuyen en este paquete; se usa una alternativa monoespaciada del sistema.
